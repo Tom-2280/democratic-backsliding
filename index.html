@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Democracies Backslide</title>
+    <!-- Tailwind CSS v3 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <!-- AOS - Animate On Scroll -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1a365d',
+                        secondary: '#2d6a4f',
+                        accent: '#7f5af0',
+                        neutral: '#2b2c34',
+                        'neutral-light': '#d1d5db',
+                        danger: '#e63946',
+                        warning: '#fca311',
+                        success: '#06d6a0',
+                        info: '#118ab2'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        serif: ['Georgia', 'Cambria', 'serif']
+                    },
+                    boxShadow: {
+                        'custom': '0 4px 20px 0 rgba(0, 0, 0, 0.1)',
+                        'hover': '0 10px 30px 0 rgba(0, 0, 0, 0.15)'
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            }
+            .transition-custom {
+                transition: all 0.3s ease;
+            }
+            .bg-gradient-primary {
+                background: linear-gradient(135deg, theme('colors.primary'), theme('colors.secondary'));
+            }
+            .section-divider {
+                height: 4px;
+                background: linear-gradient(90deg, transparent, theme('colors.accent'), transparent);
+                margin: 2rem auto;
+                width: 80%;
+                max-width: 800px;
+            }
+            .quote-block {
+                border-left: 4px solid theme('colors.accent');
+                padding-left: 1rem;
+                font-style: italic;
+                color: theme('colors.neutral');
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-neutral">
+    <!-- Header Section -->
+    <header class="bg-gradient-primary text-white py-16 px-4 md:px-8">
+        <div class="container mx-auto max-w-5xl" data-aos="fade-down">
+            <h1 class="text-4xl md:text-6xl font-bold text-center mb-4 text-shadow">Why Democracies Backslide</h1>
+            <div class="w-24 h-1 bg-white mx-auto my-6"></div>
+            <p class="text-xl text-center max-w-3xl mx-auto opacity-90">
+                An exploration of the mechanisms, vulnerabilities, and real-world examples of democratic regression
+            </p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto max-w-5xl px-4 md:px-8">
+            <ul class="flex flex-wrap justify-center py-4 text-sm md:text-base">
+                <li class="mx-2 md:mx-4 mb-2 md:mb-0">
+                    <a href="#introduction" class="block py-2 px-3 rounded-lg hover:bg-gray-100 transition-custom font-medium">Introduction</a>
+                </li>
+                <li class="mx-2 md:mx-4 mb-2 md:mb-0">
+                    <a href="#what-is-democracy" class="block py-2 px-3 rounded-lg hover:bg-gray-100 transition-custom font-medium">What is Democracy?</a>
+                </li>
+                <li class="mx-2 md:mx-4 mb-2 md:mb-0">
+                    <a href="#mechanisms" class="block py-2 px-3 rounded-lg hover:bg-gray-100 transition-custom font-medium">Mechanisms</a>
+                </li>
+                <li class="mx-2 md:mx-4 mb-2 md:mb-0">
+                    <a href="#vulnerabilities" class="block py-2 px-3 rounded-lg hover:bg-gray-100 transition-custom font-medium">Vulnerabilities</a>
+                </li>
+                <li class="mx-2 md:mx-4 mb-2 md:mb-0">
+                    <a href="#case-studies" class="block py-2 px-3 rounded-lg hover:bg-gray-100 transition-custom font-medium">Case Studies</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto max-w-5xl px-4 md:px-8 py-12">
+        <!-- Introduction Section -->
+        <section id="introduction" class="mb-16" data-aos="fade-up">
+            <div class="bg-white rounded-xl shadow-custom p-6 md:p-8">
+                <h2 class="text-3xl font-bold mb-6 text-primary">Introduction — What Is Democratic Backsliding?</h2>
+                <div class="prose max-w-none">
+                    <p class="mb-4">
+                        Democratic backsliding typically refers to the deterioration of the quality of democracy within the context of a democratic regime, a deterioration that is often accompanied by two core elements.
+                    </p>
+                    <p class="mb-4">
+                        The first is incremental, referring to the fact that the decline in the quality of democracy is usually gradual, unlike authoritarian transitions or coups (the latter are usually accompanied by sudden institutional collapse or coercive takeovers). Democratic regression often occurs slowly through "legitimate appearances" such as legal procedures, institutional repairs, and the expansion of executive power.
+                    </p>
+                    <div class="quote-block my-6">
+                        <p>Examples include using the judicial system to imprison journalists, especially in countries with control over the judiciary; influencing the fairness of elections by placing cronies in election administration; and even circumventing term limits by significantly altering the meaning of the constitution through court rulings and judicial interpretations, without formal constitutional amendment procedures.</p>
+                    </div>
+                    <p class="mb-4">
+                        We must be wary of the accumulation of these gradual changes. The second is the mechanism by which democratic backsliding occurs. Examples of democratic decline include eroding trust in elections without completely abolishing them, abolishing the norms of universal suffrage, and relaxing restrictions on executive power, whether normative or institutional.
+                    </p>
+                    <p>
+                        To understand this regression in democracy, we must first understand what is being lost, and to that end, we need to return to democracy itself.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- What is Democracy Section -->
+        <section id="what-is-democracy" class="mb-16" data-aos="fade-up" data-aos-delay="100">
+            <div class="bg-white rounded-xl shadow-custom p-6 md:p-8">
+                <h2 class="text-3xl font-bold mb-6 text-primary">What is Democracy?</h2>
+                <div class="prose max-w-none">
+                    <p class="mb-4">
+                        Democracy is an integral concept in contemporary society. It is often defined as "rule by the demos," meaning that the majority of people have the right to rule, not just a select few. Beyond this, democracy often involves political freedom—that is, no one should be forced into an unassailable political system—and political equality—that is, every citizen's rights and influence in the political process should be treated equally.
+                    </p>
+                    <p class="mb-4">
+                        The importance of these two elements to us in society is self-evident, as they determine whether democracy truly represents the people and is subject to their oversight. Political freedom allows the masses to express their preferences without fear, while political equality ensures that these preferences are treated equally in the political process, without being distorted by differences in resources or status.
+                    </p>
+                    <p class="mb-4">
+                        It is through the interaction of freedom and equality that democracy becomes a political order that allows citizens to continuously express, participate, and compete. However, democracy cannot be sustained solely by values. Because these concepts themselves do not specifically explain how political power should be organized, transferred, or checked in practice.
+                    </p>
+                    
+                    <h3 class="text-xl font-semibold mt-8 mb-4 text-secondary">Three Interdependent Foundations of Democracy</h3>
+                    <div class="grid md:grid-cols-3 gap-4 my-6">
+                        <div class="bg-gray-50 p-4 rounded-lg border-l-4 border-info">
+                            <h4 class="font-bold mb-2">Freedom of Expression</h4>
+                            <p class="text-sm">The freedom of citizens to express their opinions and the independence of the media</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg border-l-4 border-success">
+                            <h4 class="font-bold mb-2">Political Participation</h4>
+                            <p class="text-sm">To ensure equal status for every citizen in the political process</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg border-l-4 border-warning">
+                            <h4 class="font-bold mb-2">Political Competition</h4>
+                            <p class="text-sm">To ensure that public power remains substitutable</p>
+                        </div>
+                    </div>
+                    
+                    <p class="mb-4">
+                        Only when these three conditions are met simultaneously does democracy possess representativeness, openness, and accountability. Furthermore, democracy itself can be categorized into different levels in practice according to its scope.
+                    </p>
+                    <p class="mb-4">
+                        At its most basic level, democracy can be understood as a "minimalist democracy," meaning that as long as there are regular, competitive elections and the government is allowed to be replaced in elections, the state can be considered a democracy.
+                    </p>
+                    <p>
+                        If we also include political freedom, the rule of law, media independence, civil society, and checks and balances in our consideration of democracy, then democracy takes on a more "maximalist" meaning. From this, it is easy to see that democracy is not only about the system of electoral competition, but also about the overall political order in which freedom, equality, and participation are institutionalized and guaranteed.
+                    </p>
+                    <p class="mt-4">
+                        Therefore, it is also easy to see that the establishment of democracy is based on these institutionalized elements. Once these elements begin to weaken—for example, through reduced political competition, unequal social participation, or the compression of civil liberties—the quality of democracy will deteriorate, eventually leading to a process of "democratic backsliding."
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- Mechanisms Section -->
+        <section id="mechanisms" class="mb-16" data-aos="fade-up" data-aos-delay="200">
+            <div class="bg-white rounded-xl shadow-custom p-6 md:p-8">
+                <h2 class="text-3xl font-bold mb-6 text-primary">Mechanisms of Democratic Backsliding</h2>
+                <p class="mb-6">
+                    Democratic backsliding often ultimately leads to one of four paths. These mechanisms are characterized by the use of "legal tools" for "illegal purposes" — a combination of legalism, incrementalism, and operation within institutions.
+                </p>
+                
+                <div class="space-y-8">
+                    <!-- Executive Aggrandizement -->
+                    <div class="bg-gray-50 rounded-lg p-6 border-l-4 border-danger" data-aos="fade-right" data-aos-delay="100">
+                        <h3 class="text-xl font-bold mb-3 text-danger">1. Executive Aggrandizement</h3>
+                        <p class="mb-3">
+                            The expansion of executive power is often accompanied by the redistribution of resources and personnel by the rulers. This redistribution is usually achieved through bribery, appeasement, and more covert selective persecution, thereby consolidating their political control.
+                        </p>
+                        <p>
+                            This consolidation often occurs in four main areas:
+                        </p>
+                        <ul class="list-disc pl-6 mt-2 space-y-2">
+                            <li><span class="font-semibold">Elections:</span> Despite regular elections, the process can be rife with abuses of state power, biased media, and harassment of opposition.</li>
+                            <li><span class="font-semibold">Legislature:</span> Those in power may attempt to circumvent or even shut down the legislature.</li>
+                            <li><span class="font-semibold">Judiciary:</span> The expansion often attempts to subjugate the judiciary to executive power.</li>
+                            <li><span class="font-semibold">Media:</span> The executive branch actively seeks to suppress independent media using subtle repressive mechanisms.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Strategic Harassment and Repression -->
+                    <div class="bg-gray-50 rounded-lg p-6 border-l-4 border-warning" data-aos="fade-right" data-aos-delay="200">
+                        <h3 class="text-xl font-bold mb-3 text-warning">2. Strategic Harassment and Repression</h3>
+                        <p class="mb-3">
+                            This mechanism is characterized by subtlety, legitimacy, and systematic attacks on key competitive areas of the democratic system:
+                        </p>
+                        <ul class="list-disc pl-6 mt-2 space-y-2">
+                            <li><span class="font-semibold">Electoral Arena:</span> Ensures the opposition is at a disadvantage through abuse of state resources and limited media coverage.</li>
+                            <li><span class="font-semibold">Judicial Arena:</span> Attempts to subjugate the judiciary to eliminate legal checks and balances.</li>
+                            <li><span class="font-semibold">Legislative Sphere:</span> Ensures opposition condemnation has little substantial impact.</li>
+                            <li><span class="font-semibold">Media Sphere:</span> Uses restrictive press laws to "legally" harass or persecute independent journalists.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Electoral Manipulation -->
+                    <div class="bg-gray-50 rounded-lg p-6 border-l-4 border-info" data-aos="fade-right" data-aos-delay="300">
+                        <h3 class="text-xl font-bold mb-3 text-info">3. Electoral Manipulation</h3>
+                        <p class="mb-3">
+                            This refers to weakening the substantive competitiveness of elections through a series of implicit and institutionalized methods:
+                        </p>
+                        <ul class="list-disc pl-6 mt-2 space-y-2">
+                            <li>Abuse of state resources and mobilization of the bureaucratic system</li>
+                            <li>Monopolization of media exposure</li>
+                            <li>Selective harassment of opposition using tax authorities, regulatory agencies, and the judicial system</li>
+                            <li>Interference with the voting process by adjusting election rules and manipulating election commissions</li>
+                        </ul>
+                        <p class="mt-3">
+                            Although elections still exist and regime changes occasionally occur, the balance of power is often systematically tilted towards the incumbent.
+                        </p>
+                    </div>
+                    
+                    <!-- Media Capture and Shrinking Civic Space -->
+                    <div class="bg-gray-50 rounded-lg p-6 border-l-4 border-success" data-aos="fade-right" data-aos-delay="400">
+                        <h3 class="text-xl font-bold mb-3 text-success">4. Media Capture and Shrinking Civic Space</h3>
+                        <p class="mb-3">
+                            The ruling party systematically eliminates key mechanisms for checks and balances and suppresses critical voices while maintaining the appearance of democracy:
+                        </p>
+                        <ul class="list-disc pl-6 mt-2 space-y-2">
+                            <li><span class="font-semibold">Media Level:</span> Suppression of independent media through subtle means including bribery, selective allocation of state advertising, and manipulation of media organizations' debt and taxes.</li>
+                            <li><span class="font-semibold">Civic Space:</span> Use of state apparatus to "strategically harass and repress" critics through tax authorities, subservient judicial bodies, and other state institutions.</li>
+                        </ul>
+                        <p class="mt-3">
+                            Journalists, opposition politicians, and critics may be subject to surveillance, threats, harassment, or arrest.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- Institutional Vulnerabilities Section -->
+        <section id="vulnerabilities" class="mb-16" data-aos="fade-up" data-aos-delay="300">
+            <div class="bg-white rounded-xl shadow-custom p-6 md:p-8">
+                <h2 class="text-3xl font-bold mb-6 text-primary">Institutional Vulnerabilities — Why Some Democracies Backslide Faster?</h2>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Institutional Strength -->
+                    <div class="bg-gray-50 rounded-lg p-6" data-aos="fade-right">
+                        <h3 class="text-xl font-bold mb-4 text-secondary">Institutional Strength</h3>
+                        <p class="mb-4">
+                            Democracies with weak institutional strength have deficiencies in horizontal accountability, meaning that the ability of government institutions such as parliament, judiciary, and independent bodies to check and balance each other is weak.
+                        </p>
+                        <p>
+                            This means that leaders can more easily bypass the judiciary and even weaken the legislature, leading to faster regression because these institutions are powerless to prevent increasingly authoritarian behavior by government members.
+                        </p>
+                    </div>
+                    
+                    <!-- Social Polarization -->
+                    <div class="bg-gray-50 rounded-lg p-6" data-aos="fade-left">
+                        <h3 class="text-xl font-bold mb-4 text-secondary">Social Polarization</h3>
+                        <p class="mb-4">
+                            Political polarization refers to the continuously expanding gap between two political camps, making the opposing camp being portrayed as a "threat."
+                        </p>
+                        <p class="mb-4">
+                            When the opposing political camp is no longer seen as a competitor but as an "enemy," people become more willing to support extreme policies that promise to neutralize that threat.
+                        </p>
+                        <p>
+                            This shift in public attitudes creates space for political elites to pursue lasting dominance, bending rules and ignoring democratic norms along the way. This behavior, when combined, accelerates democratic backsliding.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="mt-8 p-6 bg-accent bg-opacity-10 rounded-lg border border-accent border-opacity-30">
+                    <h3 class="text-xl font-bold mb-4 text-accent">The "Lesser of Two Evils" Mentality</h3>
+                    <p>
+                        Increasing polarization means some voters will ignore potential threats to democracy because they perceive allowing the opposition to come to power as a greater threat that must be defended at all costs. This "lesser of two evils" mentality allows those in power to manipulate democratic processes in the absence of civic virtue constraints.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- Case Studies Section -->
+        <section id="case-studies" class="mb-16" data-aos="fade-up" data-aos-delay="400">
+            <div class="bg-white rounded-xl shadow-custom p-6 md:p-8">
+                <h2 class="text-3xl font-bold mb-6 text-primary">Global Case Studies — How Democracies Backslide in Reality</h2>
+                
+                <!-- Case Study Tabs -->
+                <div class="mb-6">
+                    <div class="flex flex-wrap border-b border-gray-200">
+                        <button class="case-tab px-4 py-2 font-medium text-gray-600 hover:text-primary hover:border-b-2 hover:border-primary transition-custom" data-target="turkey">
+                            Turkey — Erdogan
+                        </button>
+                        <button class="case-tab px-4 py-2 font-medium text-gray-600 hover:text-primary hover:border-b-2 hover:border-primary transition-custom" data-target="india">
+                            India — Modi
+                        </button>
+                        <button class="case-tab px-4 py-2 font-medium text-gray-600 hover:text-primary hover:border-b-2 hover:border-primary transition-custom" data-target="hungary">
+                            Hungary — Orbán
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Case Study Content -->
+                <div class="case-content" id="turkey-content">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-4 text-danger">Turkey — Recep Tayyip Erdogan</h3>
+                            
+                            <h4 class="font-bold text-lg mb-2">Background</h4>
+                            <p class="mb-4">
+                                Around 2000, Turkey was an "electoral democracy," but the military had a strong influence and the party system was unstable.
+                            </p>
+                            
+                            <h4 class="font-bold text-lg mb-2">Institutional Vulnerabilities</h4>
+                            <ul class="list-disc pl-6 mb-4 space-y-1">
+                                <li>The presidential system strengthened executive dominance (after the 2017 referendum)</li>
+                                <li>The strongman party (AKP) structurally controlled resources</li>
+                            </ul>
+                            
+                            <h4 class="font-bold text-lg mb-2">Mechanisms of Backsliding</h4>
+                            <ul class="list-disc pl-6 mb-4 space-y-1">
+                                <li>Using the judicial system to suppress the opposition (such as the HDP)</li>
+                                <li>Centralizing power through state of emergency and constitutional amendments</li>
+                                <li>The media was directly or indirectly controlled by the government</li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-bold text-lg mb-2">Reasons for Faster Sliding</h4>
+                            <ul class="list-disc pl-6 mb-4 space-y-2">
+                                <li>Taking power during a period of economic prosperity (2002–2013) → Erdogan initially enjoyed extremely high public support, accelerating the legitimacy of executive centralization</li>
+                                <li>The 2017 constitutional reform established a presidential system, structurally concentrating power in the president and accelerating the decline</li>
+                                <li>Early purges of the military and judiciary (especially after the 2016 failed coup) eliminated potential opposition forces</li>
+                                <li>The media's heavy reliance on government procurement and regulation → made it vulnerable to rapid co-optation or pressure</li>
+                            </ul>
+                            
+                            <div class="mt-6 p-4 bg-danger bg-opacity-10 rounded-lg border border-danger border-opacity-30">
+                                <h4 class="font-bold mb-2">Outcome</h4>
+                                <p>
+                                    Turkey has clearly entered into competitive authoritarianism. The regression was driven by supporters and proceeded rapidly, but it faces greater opposition compared to Hungary.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-content hidden" id="india-content">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-4 text-info">India — Narendra Modi</h3>
+                            
+                            <h4 class="font-bold text-lg mb-2">Background</h4>
+                            <p class="mb-4">
+                                India has a long-standing stable democracy, but with a highly competitive party system.
+                            </p>
+                            
+                            <h4 class="font-bold text-lg mb-2">Institutional Vulnerabilities</h4>
+                            <ul class="list-disc pl-6 mb-4 space-y-1">
+                                <li>Parliamentary system but highly centralized → ruling party majority = weak checks and balances</li>
+                                <li>Civil society and media rely on government advertising resources</li>
+                            </ul>
+                            
+                            <h4 class="font-bold text-lg mb-2">Mechanisms of Backsliding</h4>
+                            <ul class="list-disc pl-6 mb-4 space-y-1">
+                                <li>Identity politics bills targeting Muslims (CAA/NRC)</li>
+                                <li>Informal pressure to control media coverage</li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-bold text-lg mb-2">Reasons for Faster Sliding</h4>
+                            <ul class="list-disc pl-6 mb-4 space-y-2">
+                                <li>The Modi government's overwhelming parliamentary majority allows policies, including identity politics bills, to be passed quickly</li>
+                                <li>Nationalism and religious identity politics provide a broad base for social mobilization, weakening public vigilance against the erosion of democratic norms</li>
+                                <li>The media's heavy reliance on government advertising revenue makes it vulnerable to informal pressure, leading to a rapid decline in critical voices</li>
+                                <li>The opposition parties are weak and fragmented, making it difficult to form effective checks and balances</li>
+                            </ul>
+                            
+                            <div class="mt-6 p-4 bg-info bg-opacity-10 rounded-lg border border-info border-opacity-30">
+                                <h4 class="font-bold mb-2">Outcome</h4>
+                                <p>
+                                    India's democracy rating continues to decline according to Freedom House and V-Dem indices.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-content hidden" id="hungary-content">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-4 text-warning">Hungary — Viktor Orbán</h3>
+                            <p class="text-sm italic mb-4">(The Most Classic Backsliding Case)</p>
+                            
+                            <h4 class="font-bold text-lg mb-2">Background</h4>
+                            <ul class="list-disc pl-6 mb-4 space-y-1">
+                                <li>Emerging democracy since 1990, but with a weak and highly fragmented party system</li>
+                                <li>Orbán came to power in 2010 after the economic crisis with a "strongman to save the country" approach</li>
+                            </ul>
+                            
+                            <h4 class="font-bold text-lg mb-2">Institutional Vulnerabilities</h4>
+                            <ul class="list-disc pl-6 mb-4 space-y-1">
+                                <li>Proportional voting + incentive mechanisms → A majority of seats can drastically amplify the advantage</li>
+                                <li>Weak party system → Fidesz quickly monopolized representation</li>
+                                <li>Weak independence of the courts and media</li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-bold text-lg mb-2">Mechanisms of Backsliding</h4>
+                            <ul class="list-disc pl-6 mb-4 space-y-1">
+                                <li>Amending the constitution and court structure weakened judicial independence</li>
+                                <li>Gerrymandering enhanced the ruling party's structural advantage</li>
+                                <li>Expanding the national media apparatus → media capture</li>
+                            </ul>
+                            
+                            <h4 class="font-bold text-lg mb-2">Reasons for Faster Sliding</h4>
+                            <ul class="list-disc pl-6 mb-4 space-y-1">
+                                <li>Orbán enjoys extremely high public support, offering nationalism, a sense of security, and welfare subsidies</li>
+                                <li>Hungary's long-standing weak party system allowed Fidesz to rapidly consolidate the political space</li>
+                                <li>The already weak independence of the media and judiciary facilitated rapid co-optation with minimal resistance</li>
+                            </ul>
+                            
+                            <div class="mt-6 p-4 bg-warning bg-opacity-10 rounded-lg border border-warning border-opacity-30">
+                                <h4 class="font-bold mb-2">Outcome</h4>
+                                <p>
+                                    Hungary has shifted from democracy to competitive authoritarianism.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-neutral text-white py-12 px-4 md:px-8">
+        <div class="container mx-auto max-w-5xl">
+            <div class="mb-8">
+                <h2 class="text-2xl font-bold mb-4">Sources</h2>
+                <p class="mb-6">
+                    This website is based entirely on course materials from Introduction to Comparative Politics (Fall 2025), including lecture slides (L1–L23) and assigned readings.
+                </p>
+                <p class="mb-2 font-semibold">Additional external sources:</p>
+                <div class="pl-4 border-l-2 border-gray-400">
+                    <p class="mb-2">
+                        Waldner, David, and Ellen Lust. "Unwelcome change: Coming to terms with democratic backsliding." <span class="italic">Annual Review of Political Science</span> 21.1 (2018): 93-113.
+                    </p>
+                    <p>
+                        Munck, Gerardo L. "What is democracy? A reconceptualization of the quality of democracy." <span class="italic">Democratization</span> 23.1 (2016): 1-26.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-6 mt-6 text-center text-sm text-gray-400">
+                <p>&copy; 2025 Introduction to Comparative Politics. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-6 right-6 bg-primary text-white p-3 rounded-full shadow-lg opacity-0 invisible transition-all duration-300">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Initialize AOS
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({
+                duration: 800,
+                easing: 'ease-in-out',
+                once: true
+            });
+            
+            // Case Study Tabs
+            const caseTabs = document.querySelectorAll('.case-tab');
+            const caseContents = document.querySelectorAll('.case-content');
+            
+            caseTabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    const target = tab.getAttribute('data-target');
+                    
+                    // Remove active class from all tabs
+                    caseTabs.forEach(t => {
+                        t.classList.remove('text-primary', 'border-b-2', 'border-primary');
+                        t.classList.add('text-gray-600');
+                    });
+                    
+                    // Add active class to clicked tab
+                    tab.classList.add('text-primary', 'border-b-2', 'border-primary');
+                    tab.classList.remove('text-gray-600');
+                    
+                    // Hide all content
+                    caseContents.forEach(content => {
+                        content.classList.add('hidden');
+                    });
+                    
+                    // Show target content
+                    document.getElementById(`${target}-content`).classList.remove('hidden');
+                });
+            });
+            
+            // Set default active tab
+            caseTabs[0].click();
+            
+            // Back to Top Button
+            const backToTopButton = document.getElementById('back-to-top');
+            
+            window.addEventListener('scroll', () => {
+                if (window.pageYOffset > 300) {
+                    backToTopButton.classList.remove('opacity-0', 'invisible');
+                    backToTopButton.classList.add('opacity-100', 'visible');
+                } else {
+                    backToTopButton.classList.add('opacity-0', 'invisible');
+                    backToTopButton.classList.remove('opacity-100', 'visible');
+                }
+            });
+            
+            backToTopButton.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+            
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('nav a').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
